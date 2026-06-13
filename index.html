@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MyFixture</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0a0e1a;
+      color: #e8edf5;
+      line-height: 1.7;
+      padding: 40px 24px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header {
+      display: flex; align-items: center; gap: 16px;
+      margin-bottom: 48px; padding-bottom: 24px;
+      border-bottom: 1px solid #1e2d45;
+    }
+    .logo {
+      width: 48px; height: 48px;
+      background: linear-gradient(135deg, #00e5ff, #0077aa);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px;
+    }
+    .brand-name { font-size: 24px; font-weight: 700; }
+    .brand-sub { font-size: 13px; color: #6b7a99; margin-top: 2px; }
+    h1 { font-size: 32px; font-weight: 700; margin-bottom: 8px; }
+    .updated { font-size: 13px; color: #6b7a99; margin-bottom: 40px; }
+    h2 {
+      font-size: 18px; font-weight: 700;
+      color: #00e5ff; margin: 36px 0 12px;
+    }
+    p { color: #c8d0e0; margin-bottom: 16px; }
+    ul { color: #c8d0e0; padding-left: 20px; margin-bottom: 16px; }
+    li { margin-bottom: 8px; }
+    table {
+      width: 100%; border-collapse: collapse;
+      margin-bottom: 24px; font-size: 14px;
+    }
+    th {
+      text-align: left; padding: 10px 14px;
+      background: #111827; color: #6b7a99;
+      font-size: 12px; letter-spacing: 0.5px;
+      text-transform: uppercase;
+      border-bottom: 1px solid #1e2d45;
+    }
+    td {
+      padding: 10px 14px; color: #c8d0e0;
+      border-bottom: 1px solid #1e2d45;
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: none; }
+    .highlight {
+      background: rgba(0,229,255,0.06);
+      border: 1px solid rgba(0,229,255,0.2);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+    }
+    .highlight p { margin: 0; color: #e8edf5; }
+    a { color: #00e5ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 60px; padding-top: 24px;
+      border-top: 1px solid #1e2d45;
+      font-size: 13px; color: #6b7a99;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="logo">⚽</div>
+    <div>
+      <div class="brand-name">MyFixture</div>
+      <div class="brand-sub">Football Fixture & Live Scores</div>
+    </div>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <div class="updated">Last updated: June 2026</div>
+
+  <div class="highlight">
+    <p>⚡ <strong>Short version:</strong> MyFixture does not collect, sell, or share your personal data. Your preferences are stored locally in your browser. We never see them.</p>
+  </div>
+
+  <h2>1. What data we collect</h2>
+  <p>MyFixture does <strong>not</strong> collect any personal data. The extension stores the following information <strong>locally in your browser</strong> using Chrome's built-in storage:</p>
+  <ul>
+    <li>Your favorite leagues and teams</li>
+    <li>Notification preferences (on/off toggles)</li>
+    <li>Your Pro license key (if you subscribed)</li>
+    <li>Cached match data to reduce API calls</li>
+  </ul>
+  <p>If you have Chrome Sync enabled on your Google account, Chrome may sync your extension preferences across your devices — this is handled entirely by Google and is subject to Google's own privacy policy.</p>
+
+  <h2>2. Third-party services</h2>
+  <p>MyFixture connects to the following external services to function:</p>
+  <table>
+    <tr>
+      <th>Service</th>
+      <th>Purpose</th>
+      <th>Data sent</th>
+    </tr>
+    <tr>
+      <td><strong>SofaScore</strong><br><small>api.sofascore.com</small></td>
+      <td>Fetch live scores, fixtures, standings and match data</td>
+      <td>Standard HTTP request headers only (no personal data)</td>
+    </tr>
+    <tr>
+      <td><strong>LemonSqueezy</strong><br><small>api.lemonsqueezy.com</small></td>
+      <td>Validate Pro license keys</td>
+      <td>Your license key only (no name, email or payment data)</td>
+    </tr>
+  </table>
+  <p>We do not use analytics, tracking pixels, advertising networks, or any other data collection tools.</p>
+
+  <h2>3. Permissions used</h2>
+  <table>
+    <tr>
+      <th>Permission</th>
+      <th>Why it's needed</th>
+    </tr>
+    <tr>
+      <td><code>storage</code></td>
+      <td>Save your league, team and notification preferences locally</td>
+    </tr>
+    <tr>
+      <td><code>alarms</code></td>
+      <td>Schedule match reminders and live score polling</td>
+    </tr>
+    <tr>
+      <td><code>notifications</code></td>
+      <td>Send goal alerts and match reminders</td>
+    </tr>
+    <tr>
+      <td><code>tabs</code></td>
+      <td>Open the upgrade page and full-screen view</td>
+    </tr>
+  </table>
+
+  <h2>4. Data retention</h2>
+  <p>All data is stored locally in your browser. You can delete it at any time by:</p>
+  <ul>
+    <li>Uninstalling the MyFixture extension</li>
+    <li>Clearing your browser's extension storage</li>
+  </ul>
+  <p>We do not retain any data on our servers because we don't have servers that store user data.</p>
+
+  <h2>5. Children's privacy</h2>
+  <p>MyFixture is not directed at children under 13. We do not knowingly collect any information from children.</p>
+
+  <h2>6. Changes to this policy</h2>
+  <p>If we make significant changes to this privacy policy, we will update the "Last updated" date at the top of this page. Continued use of the extension after changes constitutes acceptance of the updated policy.</p>
+
+  <h2>7. Contact</h2>
+  <p>If you have any questions about this privacy policy, please contact us at:<br>
+  <a href="mailto:hola@myfixture.app">hola@myfixture.app</a></p>
+
+  <footer>
+    © 2026 MyFixture · <a href="mailto:hola@myfixture.app">hola@myfixture.app</a>
+  </footer>
+
+</div>
+</body>
+</html>
